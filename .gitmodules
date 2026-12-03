@@ -10,3 +10,6 @@
 [submodule "part09"]
 	path = part09
 	url = https://github.com/omar-alikhan/fs-typescript.git
+[submodule "part10"]
+	path = part10
+	url = https://github.com/omar-alikhan/fs-react-native.git
